@@ -75,6 +75,11 @@ The 10% lift is an assumption, and the data does not show marketing response or 
 ![Monthly in-store revenue by territory](q2_monthly_revenue.png)
 ![Revenue and transactions by category](q5_category_chart.png)
 
+## Recorded Video Presentation
+[Watch my recorded capstone presentation on Google Drive](https://drive.google.com/file/d/10n0317Wf2_ktCYzKyOyJE8mUC3507Xhi/view?usp=sharing)
+
+This recording walks through my slides, the Jupyter notebook, all six questions and my recommendation.
+
 ## Project Files
 - [`elmorry_sales_analysis.ipynb`](elmorry_sales_analysis.ipynb) — analysis for all six questions, charts and recommendation
 - [`StoreSales.csv`](StoreSales.csv) — sales transactions
@@ -85,6 +90,7 @@ The 10% lift is an assumption, and the data does not show marketing response or 
 - [`q2_monthly_revenue.png`](q2_monthly_revenue.png) — monthly revenue line chart
 - [`q5_category_chart.png`](q5_category_chart.png) — category bar charts
 - [`elmorry_capstone2_presentation.pptx`](elmorry_capstone2_presentation.pptx) — presentation slides
+- [`elmorry_capstone2_video.mp4`](elmorry_capstone2_video.mp4) — recorded video presentation
 - `README.md` — project overview, findings and recommendation
 
 ## How to Run
