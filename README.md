@@ -75,11 +75,16 @@ The 10% lift is an assumption, and the data does not show marketing response or 
 ![Monthly in-store revenue by territory](q2_monthly_revenue.png)
 ![Revenue and transactions by category](q5_category_chart.png)
 
-## Project Files
-- `elmorry_sales_analysis.ipynb`: analysis for all six questions, charts and recommendation
-- `StoreSales.csv`, `StoreDetail.csv`, `Products.csv`, `ProductCategories.csv`, `customer_list.csv`: source data
-- `q2_monthly_revenue.png`, `q5_category_chart.png`: saved charts
-- `README.md`: project overview, findings and recommendation
+### Project Files
+- [`elmorry_sales_analysis.ipynb`](elmorry_sales_analysis.ipynb) — analysis for all six questions, charts and recommendation
+- [`StoreSales.csv`](StoreSales.csv) — sales transactions
+- [`StoreDetail.csv`](StoreDetail.csv) — store locations and territory managers
+- [`Products.csv`](Products.csv) — product list
+- [`ProductCategories.csv`](ProductCategories.csv) — product categories
+- [`customer_list.csv`](customer_list.csv) — rewards customers
+- [`q2_monthly_revenue.png`](q2_monthly_revenue.png) — monthly revenue line chart
+- [`q5_category_chart.png`](q5_category_chart.png) — category bar charts
+- `README.md` — project overview, findings and recommendation
 
 ## How to Run
 Keep the CSV files in the same folder as the notebook, open it in Jupyter, and choose Kernel > Restart Kernel and Run All Cells.
