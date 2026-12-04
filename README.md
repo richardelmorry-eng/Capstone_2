@@ -1,8 +1,6 @@
 # Capstone_2
 Capstone 2: Python sales analysis comparing EmporiUm's Texas and Connecticut territories.
 
-# Capstone_2
-Capstone 2: Python sales analysis comparing EmporiUm's Texas and Connecticut territories.
 
 ## Overview
 This project analyzes EmporiUm sales data to help the marketing manager decide where to focus marketing attention next quarter.
