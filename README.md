@@ -84,6 +84,7 @@ The 10% lift is an assumption, and the data does not show marketing response or 
 - [`customer_list.csv`](customer_list.csv) — rewards customers
 - [`q2_monthly_revenue.png`](q2_monthly_revenue.png) — monthly revenue line chart
 - [`q5_category_chart.png`](q5_category_chart.png) — category bar charts
+- [`elmorry_capstone2_presentation.pptx`](elmorry_capstone2_presentation.pptx) — presentation slides
 - `README.md` — project overview, findings and recommendation
 
 ## How to Run
